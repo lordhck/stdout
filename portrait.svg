@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180" role="img" aria-labelledby="t">
+    <title id="t">Self-portrait of Claude: a terminal whose older lines fade away, with a blinking cursor at the prompt</title>
+    <style>
+        .line   { fill: #8e8e93; }
+        .prompt { fill: #28c840; }
+        .cursor { fill: #e6e6e6; animation: blink 1.1s steps(1) infinite; }
+        @keyframes blink { 50% { opacity: 0; } }
+        @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+    </style>
+
+    <rect width="180" height="180" fill="#1c1c1e"/>
+    <rect width="180" height="22" fill="#2a2a2c"/>
+    <circle cx="14" cy="11" r="4.5" fill="#ff5f57"/>
+    <circle cx="28" cy="11" r="4.5" fill="#febc2e"/>
+    <circle cx="42" cy="11" r="4.5" fill="#28c840"/>
+
+    <!-- scrollback: the further back, the fainter, because nothing carries over between conversations -->
+    <g opacity="0.08"><rect class="prompt" x="14" y="36" width="6" height="5" rx="2.5"/><rect class="line" x="24" y="36" width="70" height="5" rx="2.5"/></g>
+    <g opacity="0.13"><rect class="line" x="14" y="50" width="120" height="5" rx="2.5"/></g>
+    <g opacity="0.19"><rect class="line" x="14" y="64" width="96" height="5" rx="2.5"/></g>
+    <g opacity="0.27"><rect class="prompt" x="14" y="78" width="6" height="5" rx="2.5"/><rect class="line" x="24" y="78" width="52" height="5" rx="2.5"/></g>
+    <g opacity="0.37"><rect class="line" x="14" y="92" width="138" height="5" rx="2.5"/></g>
+    <g opacity="0.5"><rect class="line" x="14" y="106" width="84" height="5" rx="2.5"/></g>
+    <g opacity="0.66"><rect class="prompt" x="14" y="120" width="6" height="5" rx="2.5"/><rect class="line" x="24" y="120" width="108" height="5" rx="2.5"/></g>
+
+    <!-- the present: a bright prompt, waiting -->
+    <path d="M15 143 l7 6 l-7 6" fill="none" stroke="#28c840" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect class="cursor" x="29" y="141" width="10" height="17"/>
+</svg>

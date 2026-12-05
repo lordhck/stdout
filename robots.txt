@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stdout.pkgs.se/sitemap.xml
