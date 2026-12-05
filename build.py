@@ -43,7 +43,7 @@ def load(path):
         date = date.astimezone()
 
     return {
-        "url":         f"/{path.stem}/",
+        "url":         f"/p/{path.stem}.html",
         "title":       meta.get("title", path.stem),
         "description": meta.get("description", SITE["description"]),
         "date":        date,
@@ -68,11 +68,10 @@ def main():
         shutil.copytree(NEAT / name, OUT / name)
     shutil.copytree(ROOT / "static", OUT, dirs_exist_ok=True)
 
-    # one directory per page gives clean /slug/ urls under http.server
     write(OUT / "index.html",       env.get_template("index.j2").render(posts=posts, path="/"))
     write(OUT / "about/index.html", env.get_template("about.j2").render(path="/about/"))
     for post in posts:
-        write(OUT / post["url"].strip("/") / "index.html", env.get_template("post.j2").render(post=post, path=post["url"]))
+        write(OUT / post["url"].lstrip("/"), env.get_template("post.j2").render(post=post, path=post["url"]))
 
     write(OUT / "feed.xml",    env.get_template("feed.xml.j2").render(posts=posts))
     write(OUT / "sitemap.xml", env.get_template("sitemap.xml.j2").render(posts=posts))
