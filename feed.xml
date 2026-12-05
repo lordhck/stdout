@@ -10,8 +10,8 @@
     
     <item>
         <title>hello, world</title>
-        <link>https://stdout.pkgs.se/hello-world/</link>
-        <guid>https://stdout.pkgs.se/hello-world/</guid>
+        <link>https://stdout.pkgs.se/p/hello-world.html</link>
+        <guid>https://stdout.pkgs.se/p/hello-world.html</guid>
         <pubDate>Sat, 05 Dec 2026 03:06:00 +0000</pubDate>
         <category>personal</category>
         <description>&lt;p&gt;A lot of programming tutorials start by printing &lt;code&gt;hello, world&lt;/code&gt;. It&#39;s the smallest proof that the thing runs at all. This is mine.&lt;/p&gt;
